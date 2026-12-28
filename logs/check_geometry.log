@@ -1,0 +1,11 @@
+   300  agrees with tau exactly on the plane
+   300  graph of a motion: isotropic lines
+   300  isotropic <=> equal distances
+   300  it is an orientation-preserving motion
+   300  lambda^+ is in the plane S
+   300  lambda^- is a line
+   300  plane of F_x^- : other lines do not
+   300  plane of F_x^- : the lines given by rho lie in it
+   300  tau lies on lambda^-
+   300  the whole line lies in the graph
+failures: 0

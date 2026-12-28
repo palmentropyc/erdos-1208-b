@@ -1,0 +1,29 @@
+numerical evidence only: energy of the grid m^3 divided by N^(10/3)
+  m = 2  E/N^(10/3) = 1.1875
+  m = 3  E/N^(10/3) = 1.2367
+  m = 4  E/N^(10/3) = 1.2668
+  m = 5  E/N^(10/3) = 1.2801
+  m = 6  E/N^(10/3) = 1.3119
+  m = 7  E/N^(10/3) = 1.3256
+  m = 8  E/N^(10/3) = 1.3376
+  m = 9  E/N^(10/3) = 1.3487
+  m = 10  E/N^(10/3) = 1.3585
+  m = 11  E/N^(10/3) = 1.3650
+  m = 12  E/N^(10/3) = 1.3720
+       6  (6.1)
+      42  4.2, all k-rich lines
+       6  4.2, one pair of lines
+   13324  5.3 (b), cells on a line
+   60098  5.4, heavy case
+   20099  5.4, light case
+    1500  5.4, two centres
+     192  5.6, probability
+     330  Lemma 4, grid and circles
+     899  Lemma 4, grid and curves
+      13  Lemma 5
+     340  Lemma 5, expectation
+     398  dyadic class
+       6  formula (3.1)
+   67528  matched points are collinear
+   67528  p and q are injective on an isotropic line
+failures: 0
